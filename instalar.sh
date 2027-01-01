@@ -45,5 +45,6 @@ if [ "$candado" = 1 ]; then
   cp "$aqui"/candado/skills.mjs "$aqui"/candado/skills.prueba.mjs .github/candados/
   cp "$aqui"/candado/skills.yml .github/workflows/skills.yml
   echo "Candado instalado. Si ya tienes PR abiertos, pon la fecha de hoy en SKILLS_VIGENTE_DESDE, dentro de .github/workflows/skills.yml."
+  echo "Falta un paso tuyo: marca «skills» como control obligatorio en GitHub. Sin eso avisa, pero no detiene el PR."
 fi
 echo "Siguiente paso: llena los comandos de .claude/skills/verificar-en-la-app/SKILL.md con los de tu repo."
