@@ -1,6 +1,6 @@
 ---
 name: candado-demostrado
-description: "Usar sin que la pidan al crear o cambiar el código que envía, aparta, devuelve o libera dinero, si esa promesa todavía no tiene demostración. Revisa todos los órdenes posibles de los pasos, no solo los que alguien probó."
+description: "Obligatoria al crear o cambiar cómo se envía, aparta, reintenta, devuelve o libera dinero, si esa promesa todavía no tiene demostración. No entra por un texto, una pantalla o un reporte. Revisa todos los órdenes posibles de los pasos, no solo los que alguien probó."
 ---
 
 # Candado demostrado
@@ -26,6 +26,6 @@ Toma solo la promesa que toca el cambio, una a la vez. Si ya tiene demostración
 ## Qué contestas
 La promesa en una frase, el resultado, hasta qué límite se revisó y qué no cubre. Nunca digas «demostrado» sin decir el límite.
 
-Instalar la herramienta o agregarla a las pruebas de cada PR lleva visto bueno aparte.
+Instalar la herramienta o agregarla a las pruebas de cada PR lleva visto bueno aparte. Mientras llega, deja una prueba contra una base real con dos operaciones a la vez y una respuesta perdida, y escribe en el PR que la demostración está pendiente. No la des por hecha.
 
 <!-- Adaptada al español de pstack, de Lauren Tan (@poteto). Licencia MIT: https://github.com/cursor/plugins/tree/main/pstack -->

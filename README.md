@@ -4,7 +4,7 @@
 
 44 skills en español para que tus agentes construyan bancos, fintech y cualquier sistema que mueve dinero.
 
-Nadie tiene que pedirlas: cada una dice cuándo entra y el agente la abre solo. Si el repo lo quiere, un candado detiene el PR que se las salta.
+Nadie tiene que pedirlas: cada una dice cuándo entra, y si el trabajo le toca es obligatoria. Si el repo lo quiere, un candado detiene el PR que se las salta.
 
 ## Instalar
 
@@ -116,7 +116,7 @@ Después llena los comandos de tu app en `.claude/skills/verificar-en-la-app/SKI
 
 ## El candado
 
-Una regla escrita se olvida. El [candado](candado/skills.mjs) es una revisión de GitHub que mira qué archivos cambió el PR y pide un renglón por cada skill que tocaba:
+Una regla escrita se olvida. El [candado](candado/skills.mjs) es una revisión de GitHub que mira qué archivos y qué líneas cambió el PR, y pide un renglón por cada skill que tocaba:
 
 ```
 ## Skills
@@ -124,7 +124,11 @@ Una regla escrita se olvida. El [candado](candado/skills.mjs) es una revisión d
 - `que-mas-puede-romper`: no aplica porque solo cambia el color de la insignia
 ```
 
-Solo comprueba que esté escrito. Que sea cierto lo revisa otro agente, con `revision-independiente`. No corre en borradores ni en PR de Dependabot, y puedes ponerle fecha de inicio para no detener los que ya están abiertos.
+Reconoce las de dinero, accesos, pagos en duda, topes, firmas, conciliación, base de datos, pantallas y reglas. Las demás las exige quien revisa. Busca palabras en español y en inglés: agrega en [`skills.mjs`](candado/skills.mjs) las de tu negocio.
+
+**Para que de verdad detenga el PR,** márcalo como obligatorio en GitHub: **Settings → Rules → Rulesets**, regla **Require status checks to pass**, y agrega `skills`. Sin ese paso avisa, pero no detiene. Pide también la revisión de una persona para cambiar `.github/` y `.claude/skills/`, porque un PR puede modificar su propio candado.
+
+Solo comprueba que esté escrito y que no sea el mismo renglón copiado. Que sea cierto lo revisa otro agente, con `revision-independiente`. No corre en borradores ni en PR de Dependabot, y puedes ponerle fecha de inicio para no detener los que ya están abiertos.
 
 ## Antes de usarlas con dinero real
 

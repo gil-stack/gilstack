@@ -5,7 +5,7 @@ description: "Usar al empezar cualquier trabajo, para escoger qué skills tocan,
 
 # Guía de las skills
 
-Las skills entran solas y tienen preferencia: si una aplica a tu trabajo, se usa, aunque nadie la pida y aunque tengas otra forma de hacerlo. Solo la detiene una instrucción de la persona responsable o una regla de dinero, seguridad o cumplimiento del repo.
+Las skills son obligatorias cuando el trabajo les toca, y solo entonces: si una aplica, se usa, aunque nadie la pida y aunque tengas otra forma de hacerlo. Solo la detiene una instrucción de la persona responsable o una regla de dinero, seguridad o cumplimiento del repo.
 
 ## Al empezar un trabajo
 1. Lee las skills que existen hoy en el repo. No uses ni menciones una que no esté instalada.
@@ -22,7 +22,8 @@ Las skills entran solas y tienen preferencia: si una aplica a tu trabajo, se usa
 | Una pantalla nueva, una API o un camino nuevo del dinero | `comparar-propuestas`, `dibujar-estados` |
 | Corregir una falla | `prueba-antes-del-arreglo`, `errores-que-no-se-repiten` |
 | Escribir o revisar código | `principios-de-construccion`, `tipos-que-protegen`, `limpiar-comentarios` |
-| Algo que mueve dinero, accesos o datos de clientes | `que-mas-puede-romper`, `intenta-romperlo`, `candado-demostrado`, `mantener-candado-demostrado` |
+| Algo que mueve dinero, accesos o datos de clientes | `que-mas-puede-romper`, `intenta-romperlo` |
+| Cómo se envía, aparta, reintenta, devuelve o libera dinero | `candado-demostrado`, `mantener-candado-demostrado`, `pago-en-duda` |
 | Saldos, cortes o conciliaciones | `cuadre-en-cero` |
 | Un pago sin respuesta, duplicado o sin abonar | `pago-en-duda` |
 | Acciones del equipo sobre dinero, permisos o contacto | `dos-firmas` |
