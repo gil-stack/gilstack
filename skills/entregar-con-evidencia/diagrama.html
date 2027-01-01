@@ -1,0 +1,31 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><title>Diagrama de antes y después</title>
+<style>
+*{box-sizing:border-box;margin:0}
+body{width:540px;padding:30px 24px 28px;background:#f5f8f7;color:#12201c;font:500 16px/1.32 system-ui,sans-serif;text-wrap:balance}
+h1{font-size:27px;line-height:1.15;font-weight:750;letter-spacing:-.02em}
+.para{margin:10px 0 22px;font-size:17px;color:#4a5b56}
+.rej{display:grid;grid-template-columns:1fr 1fr;column-gap:14px}
+.col{font-weight:750;font-size:18px;padding-bottom:10px}
+.col.d{color:#0b7a64}
+.p{background:#fff;border:1.5px solid #dbe4e1;border-radius:14px;padding:12px 13px;display:flex;flex-direction:column;justify-content:center;min-height:74px}
+.p b{display:block;font-size:14px;font-weight:750;margin-bottom:3px}
+.p.falla{background:#fdeeeb;border-color:#e5806f}.p.falla b{color:#a8321f}
+.p.nuevo{background:#e3f7f2;border-color:#1dbb9d}.p.nuevo b{color:#0b7a64}
+.p.viejo{background:#eef1f0;border-color:#a9b6b2}.p.viejo b{color:#4a5b56}
+.f{height:24px;display:grid;place-items:center;color:#8a9a95}
+dl{margin-top:24px;background:#fff;border-radius:16px;padding:4px 16px}
+dl div{padding:12px 0;border-top:1px solid #e6edeb}dl div:first-child{border:0}
+dt{font-weight:750;font-size:14px;color:#4a5b56}dd{margin:2px 0 0}
+</style><body><script>
+// Los datos llegan de un .json: {titulo, para, antes:[paso], despues:[paso], pie:[[rotulo, texto]]}
+// paso = "texto" si es igual en los dos lados; ["falla","texto"] lo que estaba mal; ["viejo","texto"] lo que era distinto sin estar mal; ["nuevo","texto"] lo que cambió.
+function pintar(d){
+  const e=(t,c,x)=>{const n=document.createElement(t);if(c)n.className=c;if(x)n.textContent=x;return n}
+  const paso=p=>{const [c,t]=Array.isArray(p)?p:["",p];const n=e("div","p "+c);
+    if(c)n.append(e("b","",{falla:"✕ Aquí fallaba",viejo:"Así era",nuevo:"✓ Esto cambió"}[c]));n.append(e("span","",t));return n}
+  const b=document.body;b.append(e("h1","",d.titulo),e("p","para",d.para));
+  const r=e("div","rej");r.append(e("div","col","Antes"),e("div","col d","Ahora"));
+  d.antes.forEach((_,i)=>{if(i)r.append(e("div","f","↓"),e("div","f","↓"));r.append(paso(d.antes[i]),paso(d.despues[i]))});
+  const l=e("dl");d.pie.forEach(([k,v])=>{const f=e("div");f.append(e("dt","",k),e("dd","",v));l.append(f)});
+  b.append(r,l)}
+</script></body></html>

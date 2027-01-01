@@ -1,0 +1,8 @@
+{
+  "name": "gilstack",
+  "version": "1.0.0",
+  "description": "44 skills en español para agentes que construyen bancos, fintech y cualquier sistema que mueve dinero.",
+  "author": { "name": "gil-stack" },
+  "homepage": "https://github.com/gil-stack/gilstack",
+  "license": "MIT"
+}

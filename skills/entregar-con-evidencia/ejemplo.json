@@ -1,0 +1,42 @@
+{
+  "titulo": "Un reporte que llega tarde ya no da falsa alarma",
+  "para": "Cada noche el sistema compara sus cuentas con las del banco.",
+  "antes": [
+    "Se comparan las cuentas del día",
+    "Todo da cero, pero falta el reporte del banco",
+    [
+      "falla",
+      "Guardaba el día como «no cuadra»"
+    ],
+    [
+      "falla",
+      "Sonaba una alerta, aunque no faltara dinero"
+    ]
+  ],
+  "despues": [
+    "Se comparan las cuentas del día",
+    "Todo da cero, pero falta el reporte del banco",
+    [
+      "nuevo",
+      "Espera el reporte unas horas más"
+    ],
+    [
+      "nuevo",
+      "Si llega y da cero, no hay alerta. Si no llega, avisa"
+    ]
+  ],
+  "pie": [
+    [
+      "Qué notas tú",
+      "Menos alertas falsas por la mañana."
+    ],
+    [
+      "Qué no cambió",
+      "Si falta un solo centavo, la alerta suena igual que antes."
+    ],
+    [
+      "Cómo se comprobó",
+      "Con pruebas automáticas contra una base de datos de prueba."
+    ]
+  ]
+}

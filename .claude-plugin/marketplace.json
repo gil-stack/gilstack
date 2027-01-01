@@ -1,0 +1,11 @@
+{
+  "name": "gilstack",
+  "owner": { "name": "gil-stack" },
+  "plugins": [
+    {
+      "name": "gilstack",
+      "source": "./",
+      "description": "44 skills en español para agentes que construyen bancos, fintech y cualquier sistema que mueve dinero."
+    }
+  ]
+}
